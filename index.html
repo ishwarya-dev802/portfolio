@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ishwarya Nimmakayala | Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            width: 100%;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header a button {
+            margin: 10px;
+            padding: 10px 20px;
+            background-color: #555;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        header a button:hover {
+            background-color: #777;
+        }
+
+        main {
+            width: 90%;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        #about {
+            background-color: #d0eaff; /* Light Blue */
+        }
+
+        #skills {
+            background-color: #d4f5d4; /* Light Green */
+        }
+
+        #projects {
+            background-color: #fff8cc; /* Light Yellow */
+        }
+
+        #contact {
+            background-color: #fcd5ce; /* Light Coral */
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 10px 0;
+            border: 3px solid #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #aaa;
+            padding: 10px;
+            text-align: left;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        form label, form input, form button {
+            display: block;
+            margin: 10px 0;
+            width: 100%;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        button[type="submit"] {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <a href="#about"><button>About</button></a>
+        <a href="#skills"><button>Skills</button></a>
+        <a href="#projects"><button>Projects</button></a>
+        <a href="#contact"><button>Contact</button></a>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Hello Everyone!!</h2>
+            <h1> Iam Ishwarya Nimmakayala</h1>
+            <img src="image.jpg" alt="Ishwarya's Photo">
+            <p>I am a passionate web developer with expertise in front-end technologies.</p>
+            <p>I am currently pursuing my B.Tech at <em>Bapatla Women's Engineering College</em> in Bapatla.</p>
+            <p>I have good knowledge in UI design & Html.</p>
+            <p><strong>Click here</strong> to explore what I have learned in UI, HTML, and CSS.</p>
+        </section>
+
+        <section id="skills">
+            <h1>My Skills</h1>
+            <ol style="text-align: left;">
+                <li>Python Basics</li>
+                <li>HTML Basics</li>
+                <li>CSS Basics</li>
+                <li>UI Design</li>
+            </ol>   
+        </section>
+
+        <section id="projects">
+            <h1>My Projects</h1>
+            <table>
+                <tr>
+                    <th>Projects</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Sign-in & Sign-up Pages</td>
+                    <td>Designed using Figma as part of UI/UX practice.</td>
+                </tr>
+                <tr>
+                    <td>Portfolio Website</td>
+                    <td>Built with HTML, CSS, and JavaScript.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h1>Contact Me</h1>
+            <p>Feel free to get in touch with me..</p>
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" id="male" value="Male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="Female">
+                <label for="female">Female</label>
+
+                <label>Interests:</label>
+                <input type="checkbox" id="coding" value="Coding">
+                <label for="coding">Coding</label>
+                <input type="checkbox" id="designing" value="Designing">
+                <label for="designing">Designing</label>
+
+                <label for="bio">Bio (max 20 characters):</label>
+                <input type="text" id="bio" maxlength="20">
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Ishwarya Nimmakayala. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript to handle form submission
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+
+            if (name && email) {
+                alert(`Thank you, ${name}! I will get back to you at ${email}.`);
+                this.reset(); // Reset the form after submission
+            } else {
+                alert("Please fill out all required fields.");
+            }
+        });
+    </script>
+</body>
+</html>
